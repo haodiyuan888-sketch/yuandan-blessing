@@ -1,0 +1,1 @@
+{"description":"元旦祝福网页 - 元旦夜游图十站小游戏","engines":{"node":">=18"},"license":"MIT","main":"server.js","name":"yuandan-blessing","scripts":{"start":"node server.js"},"version":"1.0.0"}
